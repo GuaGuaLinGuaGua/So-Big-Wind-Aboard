@@ -10,8 +10,8 @@ A static site — plain HTML, no build step.
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home page |
-| `privacy.html` | Privacy policy (`/privacy`) |
-| `terms.html` | Terms of service (`/terms`) |
+| `privacy.html` | Privacy policy (`/privacy.html`) |
+| `terms.html` | Terms of service (`/terms.html`) |
 | `favicon.svg` | Site icon |
 | `robots.txt` | Crawler directives |
 | `sitemap.xml` | Sitemap |
@@ -23,6 +23,4 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-Pretty URLs (`/privacy`, `/terms`) are resolved by the hosting layer
-(e.g. Caddy `try_files {path} {path}.html`), so locally append `.html` when
-testing those pages directly.
+Use explicit .html links on OSS. Pushing to main runs the Singapore OSS deployment.
