@@ -1,0 +1,9 @@
+main.container { padding-top: 24px; }
+.contact { padding: clamp(20px, 5vw, 32px); border-radius: 18px; background: #eff8f7; margin: 0 0 22px; }
+.contact p { line-height: 1.65; margin: 12px 0; }
+.mail { display: inline-block; padding: 10px 16px; background: var(--accent); color: white; font-weight: 600; border-radius: 8px; }
+.contact .fallback { font-size: 15px; margin: 14px 0 0; color: var(--ink-soft); }
+.safe { border-inline-start: 3px solid #b97820; padding-inline-start: 14px; }
+dt { font-weight: 600; margin-top: 14px; }
+dd { margin: 2px 0; color: var(--ink-soft); }
+footer.site { margin-top: 28px; }
